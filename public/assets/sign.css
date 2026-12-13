@@ -1,0 +1,31 @@
+/* Printable sign, US Letter portrait. Screen preview is a scaled page; print uses real inches. */
+@page { size: letter; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #ddd; font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif; color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.bar { background: #000; color: #f6f1de; padding: .7rem 1rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; font-size: .95rem; }
+.bar button { font: 700 1rem system-ui, sans-serif; padding: .6rem 1rem; border-radius: .4rem; border: 2px solid #f6f1de; background: #f6f1de; color: #000; cursor: pointer; }
+.sheet { position: relative; width: 8.5in; height: 11in; margin: 1rem auto; background: #fff; padding: 0 .6in .5in; overflow: hidden; }
+.top { display: flex; align-items: center; gap: .3in; background: #000; color: #f6f1de; margin: 0 -.6in; padding: .22in .6in; }
+.logo { width: 1.35in; height: 1.35in; display: block; }
+.presents p { margin: 0; }
+.p1 { font-size: 15pt; color: #9aa39b; }
+.p2 { font-family: "Rockwell", "Roboto Slab", Cambria, Georgia, serif; font-weight: 800; font-size: 30pt; line-height: 1.05; }
+h1 { font-family: "Rockwell", "Roboto Slab", Cambria, Georgia, serif; font-weight: 900; font-size: 44pt; line-height: 1.05; margin: .22in 0 .04in; text-align: center; }
+.ball { font-size: 38pt; }
+.scan { text-align: center; font-size: 22pt; font-weight: 700; margin: 0 0 .12in; }
+.qr { width: 3.25in; height: 3.25in; margin: 0 auto; border: 3px solid #000; }
+.qr svg { display: block; width: 100%; height: 100%; }
+.url { text-align: center; font-size: 13pt; margin: .06in 0 .12in; word-break: break-all; }
+.steps { font-size: 15.5pt; line-height: 1.25; margin: 0 .2in .1in .55in; padding: 0; }
+.steps li { margin: 0 0 .06in; }
+.foot { text-align: center; font-size: 14pt; font-weight: 600; margin: .08in 0 .08in; }
+.bottom { position: absolute; left: .6in; right: .6in; bottom: .4in; display: flex; align-items: center; justify-content: space-between; gap: .3in; border-top: 2px solid #000; padding-top: .14in; }
+.wifi { font-size: 15pt; margin: 0; line-height: 1.35; }
+.wq { width: 1.05in; margin: 0; text-align: center; font-size: 8pt; line-height: 1.15; flex: none; }
+.wq svg { display: block; width: 100%; height: auto; border: 1px solid #000; }
+.wq figcaption { margin-top: 2px; }
+@media print {
+  html, body { background: #fff; }
+  .sheet { margin: 0; }
+  .noprint { display: none !important; }
+}

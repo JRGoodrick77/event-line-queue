@@ -1,0 +1,13 @@
+{
+  "name": "event-line-queue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QR waitlist for a live performer at a private event: guest phones, a reader iPad, a host dashboard and a TV board.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-timeout=60000 \"test/*.test.js\""
+  },
+  "dependencies": { "qrcode": "^1.5.4" }
+}

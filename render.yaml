@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: event-line-queue
+    runtime: node
+    plan: starter
+    region: ohio
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    disk:
+      name: queue-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATA_DIR
+        value: /data
+      - key: TRUST_PROXY
+        value: "1"
+      - key: ALLOW_TEST_CLOCK
+        value: "1"   # set to 0 for a real event
+      - key: HOST_PIN
+        sync: false
+      - key: READER_PIN
+        sync: false
